@@ -1,0 +1,5 @@
+{
+  "name": "System Design Evaluation Portal",
+  "description": "A portal for users to create and receive AI-driven evaluations for their software system designs through a step-by-step process.",
+  "requestFramePermissions": []
+}
